@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Snow White and the Seven Dwarfs",
+        "genre": "Musical"
+    },
+    {
+        "id": 2,
+        "name": "The Sword in the Stone",
+        "genre": "Adventure"
+    },
+    {
+        "id": 3,
+        "name": "Beauty and the Beast",
+        "genre": "Musical"
+    },
+    {
+        "id": 4,
+        "name": "3 Ninjas",
+        "genre": "Action"
+    },
+    {
+        "id": 5,
+        "name": "Super Mario Bros.",
+        "genre": "Action"
+    },
+    {
+        "id": 6,
+        "name": "The Three Musketeers",
+        "genre": "Adventure"
+    },
+    {
+        "id": 7,
+        "name": "Cool Runnings",
+        "genre": "Comedy"
+    },
+    {
+        "id": 8,
+        "name": "The Nightmare Before Christmas",
+        "genre": "Musical"
+    },
+    {
+        "id": 9,
+        "name": "Sister Act 2 Back in the Habit",
+        "genre": "Comedy"
+    },
+    {
+        "id": 10,
+        "name": "The Puppet Masters",
+        "genre": "Horror"
+    },
+    {
+        "id": 11,
+        "name": "Squanto: A Warrior's Tale",
+        "genre": "Drama"
+    },
+    {
+        "id": 12,
+        "name": "Miami Rhapsody",
+        "genre": "Romantic Comedy"
+    },
+    {
+        "id": 13,
+        "name": "The Jerky Boys",
+        "genre": "Comedy"
+    },
+    {
+        "id": 14,
+        "name": "Heavy Weights",
+        "genre": "Comedy"
+    }
+]

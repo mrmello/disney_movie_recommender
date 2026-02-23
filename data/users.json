@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Ana Lima",
+        "gender": "female",
+        "age": 25,
+        "watched": [
+            {
+                "id": 1,
+                "name": "Snow White and the Seven Dwarfs",
+                "genre": "Musical"
+            },
+            {
+                "id": 3,
+                "name": "Beauty and the Beast",
+                "genre": "Musical"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Bruno Ferreira",
+        "gender": "male",
+        "age": 27,
+        "watched": [
+            {
+                "id": 1,
+                "name": "3 Ninjas",
+                "genre": "Action"
+            },
+            {
+                "id": 2,
+                "name": "Super Mario Bros.",
+                "genre": "Action"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Camila Souza",
+        "gender": "female",
+        "age": 30,
+        "watched": [
+            {
+                "id": 1,
+                "name": "Cool Runnings",
+                "genre": "Comedy"
+            },
+            {
+                "id": 4,
+                "name": "Sister Act 2 Back in the Habit",
+                "genre": "Comedy"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Diego Almeida",
+        "gender": "male",
+        "age": 22,
+        "watched": [
+            {
+                "id": 1,
+                "name": "The Puppet Masters",
+                "genre": "Horror"
+            },
+            {
+                "id": 2,
+                "name": "3 Ninjas",
+                "genre": "Action"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Eduarda Nunes",
+        "gender": "female",
+        "age": 28,
+        "watched": [
+            {
+                "id": 1,
+                "name": "Miami Rhapsody",
+                "genre": "Romantic Comedy"
+            },
+            {
+                "id": 2,
+                "name": "The Jerky Boys",
+                "genre": "Comedy"
+            }
+        ]
+    }
+]
